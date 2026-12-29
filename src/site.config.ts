@@ -43,6 +43,13 @@ export const siteConfig = {
   sameAs: [] as readonly string[],
   /** Short line shown next to the name, in the default title, and on social cards. */
   tagline: 'كل أداة صغيرة، على جهازك',
+  /**
+   * Latin name and line for the 1200x630 social card (src/site/brand-image.tsx).
+   * The card is rasterised by satori, which cannot shape Arabic script, so the card
+   * stays Latin even though the site itself is Arabic.
+   */
+  socialCardName: 'Mazag tools',
+  socialCardTagline: 'Every small tool, on your device.',
   /** One-sentence pitch used for meta descriptions and the manifest. */
   description:
     'A private toolbox for PDFs, images, audio, video, code, data and text. Every tool runs in your browser, so your files never leave your device.',

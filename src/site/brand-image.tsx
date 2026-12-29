@@ -100,7 +100,7 @@ export function socialCardResponse(stats: { tools: number; categories: number })
             />
           </svg>
         </div>
-        <div style={{ fontSize: 40, fontWeight: 600, letterSpacing: -1 }}>{siteConfig.name}</div>
+        <div style={{ fontSize: 40, fontWeight: 600, letterSpacing: -1 }}>{siteConfig.socialCardName}</div>
       </div>
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
@@ -113,7 +113,7 @@ export function socialCardResponse(stats: { tools: number; categories: number })
             maxWidth: 940,
           }}
         >
-          {`${siteConfig.tagline}.`}
+          {`${siteConfig.socialCardTagline}.`}
         </div>
         <div style={{ fontSize: 30, color: '#a9b1bd', maxWidth: 900, lineHeight: 1.35 }}>
           {s.pdfsImagesAudioVideo}
