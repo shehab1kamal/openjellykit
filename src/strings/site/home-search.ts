@@ -5,5 +5,5 @@ export const s = defineStrings('site/home-search', {
   searchTools: (toolCount: number) => `ابحث في ${toolCount} أداة`,
   whatDoYouNeedTo: 'ابحث عن أداة، أو أفلت ملفاً',
   clearSearch: 'مسح البحث',
-  searchCouldNotLoad: 'Search could not load. Check your connection and try again.',
+  searchCouldNotLoad: 'تعذّر تحميل البحث. تحقّق من اتصالك وحاول مرة أخرى.',
 });

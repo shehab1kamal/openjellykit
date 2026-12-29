@@ -5,10 +5,10 @@
  * into the shared chunk.
  */
 export const s = {
-  didNotFinish: 'This page did not finish loading',
-  ranIntoProblem: 'This page ran into a problem',
-  checkConnection: 'Check your connection and try again. Nothing you entered has left this device.',
-  reloadHelps: 'Reloading usually helps. Nothing you entered has left this device.',
-  reloadPage: 'Reload page',
-  tryAgain: 'Try again',
+  didNotFinish: 'لم تُكمل هذه الصفحة التحميل',
+  ranIntoProblem: 'واجهت هذه الصفحة مشكلة',
+  checkConnection: 'تحقّق من اتصالك وحاول مرة أخرى. لم يخرج أي شيء أدخلته من هذا الجهاز.',
+  reloadHelps: 'إعادة التحميل تساعد عادة. لم يخرج أي شيء أدخلته من هذا الجهاز.',
+  reloadPage: 'أعد تحميل الصفحة',
+  tryAgain: 'حاول مرة أخرى',
 } as const;

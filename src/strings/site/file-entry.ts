@@ -41,11 +41,11 @@ export const s = defineStrings('site/file-entry', {
   /* The home page's hero */
   invitation: 'أفلت أي ملف',
   // Nothing can be dragged in on a touch screen: there the same place says this.
-  invitationTouch: 'Open anything',
-  figureItOut: 'We’ll figure out what it is.',
+  invitationTouch: 'افتح أي ملف',
+  figureItOut: 'وسنعرف نوعه تلقائياً.',
   formatsFiles: 'Files',
   formatsPaste: 'أو الصق',
-  orSearchTools: (toolCount: number) => `Or search ${toolCount} tools`,
+  orSearchTools: (toolCount: number) => `أو ابحث في ${toolCount} أداة`,
   filesStay: 'الملفات تبقى على جهازك. لا يُرفع شيء.',
   chooseAFile: 'اختر ملفاً',
   paste: 'الصق',

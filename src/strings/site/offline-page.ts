@@ -1,17 +1,17 @@
 import { defineStrings } from '@/lib/strings';
 
 export const s = defineStrings('site/offline-page', {
-  home: 'Home',
-  thisPageIsNot: 'This page is not saved on this device',
-  tryAgain: 'Try again',
-  thereIsNoConnectionAnd: 'There is no connection, and',
+  home: 'الرئيسية',
+  thisPageIsNot: 'هذه الصفحة غير محفوظة على هذا الجهاز',
+  tryAgain: 'حاول مرة أخرى',
+  thereIsNoConnectionAnd: 'لا يوجد اتصال، و',
   hasNotBeenOpened:
-    'has not been opened in this browser before, so there is no copy of it to show. Reconnect and try again, or open one of the pages below.',
-  toolsSavedOnThisDevice: 'Tools saved on this device',
-  noneYetOpenA: 'None yet. Open a tool while you are connected and it is kept here automatically.',
-  otherSavedPages: 'Other saved pages',
-  offline: 'Offline',
-  savedOnThisDevice: 'Saved on this device',
+    'لم تُفتح في هذا المتصفح من قبل، فلا توجد نسخة منها لعرضها. أعد الاتصال وحاول مرة أخرى، أو افتح إحدى الصفحات أدناه.',
+  toolsSavedOnThisDevice: 'أدوات محفوظة على هذا الجهاز',
+  noneYetOpenA: 'لا شيء بعد. افتح أداة وأنت متصل وستُحفظ هنا تلقائياً.',
+  otherSavedPages: 'صفحات محفوظة أخرى',
+  offline: 'دون اتصال',
+  savedOnThisDevice: 'محفوظة على هذا الجهاز',
   everyPageYouOpen:
-    'Every page you open is kept in this browser, with the code it needs, so it opens and runs with no connection. Tools that use a large engine keep it after their first run.',
+    'كل صفحة تفتحها تُحفظ في هذا المتصفح مع الشفرة التي تحتاجها، فتعمل بلا اتصال. والأدوات التي تستخدم محركاً كبيراً تحتفظ به بعد أول تشغيل.',
 });
