@@ -39,17 +39,17 @@ export const PASTE_FORMATS = ['JSON', 'CSV', 'JWT', 'URL'] as const;
  */
 export const s = defineStrings('site/file-entry', {
   /* The home page's hero */
-  invitation: 'Drop anything',
+  invitation: 'أفلت أي ملف',
   // Nothing can be dragged in on a touch screen: there the same place says this.
-  invitationTouch: 'Open anything',
-  figureItOut: 'We’ll figure out what it is.',
+  invitationTouch: 'افتح أي ملف',
+  figureItOut: 'وسنعرف نوعه تلقائياً.',
   formatsFiles: 'Files',
-  formatsPaste: 'Or paste',
-  orSearchTools: (toolCount: number) => `Or search ${toolCount} tools`,
-  filesStay: 'Files stay on this device. Nothing is uploaded.',
-  chooseAFile: 'Choose a file',
-  paste: 'Paste',
-  pasteFromClipboard: 'Paste a file or text from the clipboard',
+  formatsPaste: 'أو الصق',
+  orSearchTools: (toolCount: number) => `أو ابحث في ${toolCount} أداة`,
+  filesStay: 'الملفات تبقى على جهازك. لا يُرفع شيء.',
+  chooseAFile: 'اختر ملفاً',
+  paste: 'الصق',
+  pasteFromClipboard: 'الصق ملفاً أو نصاً من الحافظة',
   kindTab: (family: string) => KIND_TABS[family] ?? '',
 
   /* While a file is held over the window. The first two are replaced once its kind is known. */
@@ -58,7 +58,7 @@ export const s = defineStrings('site/file-entry', {
   dropAnywhere: 'Drop anywhere on this page. Nothing is uploaded.',
   dropToUseIn: (tool: string) => `Drop to use in ${tool}`,
   dropHereToFind: 'Or drop here to see every tool that takes it',
-  staysHere: 'Nothing is uploaded. Files stay on this device.',
+  staysHere: 'لا يُرفع شيء. الملفات تبقى على جهازك.',
 
   /* The header */
   openAFile: 'Open a file',

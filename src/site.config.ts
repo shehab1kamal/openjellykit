@@ -14,39 +14,42 @@ function normaliseUrl(raw: string | undefined): string {
 
 export const siteConfig = {
   /** Product name. */
-  name: 'Open Jellykit',
+  name: 'أدوات مزاج',
   /** Maintainer label used in Organization and page attribution metadata. */
-  teamName: 'Open Jellykit Team',
+  teamName: 'مزاج',
   /**
    * The name as people write it with this site's domain. Used where the site must be told apart
    * from an unrelated project with a similar name, and as a Schema.org alternateName.
    */
-  domainName: 'openjellykit.com',
+  domainName: 'tools.mazag.now',
   /** Schema.org alternateName: only names this site is actually known by. */
-  alternateNames: ['openjellykit.com', 'OpenJellykit'] as readonly string[],
+  alternateNames: ['tools.mazag.now', 'أدوات مزاج'] as readonly string[],
   /**
    * An earlier, unrelated project with a similar name. Set to `undefined` in self-hosted forks
    * that use a different brand name.
    */
-  namesake: {
-    name: 'Jellykit',
-    domain: 'jellykit.site',
-    url: 'https://jellykit.site',
-    creator: 'Abhinav Jha',
-  } as { name: string; domain: string; url: string; creator: string } | undefined,
+  namesake: undefined as
+    | { name: string; domain: string; url: string; creator: string }
+    | undefined,
   /** One sentence for structured data descriptions when `namesake` is set. */
-  independenceNote: 'Independent browser toolbox, not affiliated with jellykit.site.' as
-    string | undefined,
+  independenceNote: undefined as string | undefined,
   /**
    * Public source repository URL, linked from the header, the home page, the footer, /about/ and
    * /verify/. Set to `undefined` to hide every one of them. The words beside the links name GitHub
    * and the MIT License (src/strings/site/): a fork hosted or licensed otherwise changes them there.
    */
-  repoUrl: 'https://github.com/OpenJellyKit/openjellykit' as string | undefined,
+  repoUrl: undefined as string | undefined,
   /** Verified external profile URLs (GitHub, X, directories, extensions) for Organization.sameAs. */
-  sameAs: ['https://github.com/OpenJellyKit/openjellykit'] as readonly string[],
+  sameAs: [] as readonly string[],
   /** Short line shown next to the name, in the default title, and on social cards. */
-  tagline: 'Every small tool, on your device',
+  tagline: 'كل أداة صغيرة، على جهازك',
+  /**
+   * Latin name and line for the 1200x630 social card (src/site/brand-image.tsx).
+   * The card is rasterised by satori, which cannot shape Arabic script, so the card
+   * stays Latin even though the site itself is Arabic.
+   */
+  socialCardName: 'Mazag tools',
+  socialCardTagline: 'Every small tool, on your device.',
   /** One-sentence pitch used for meta descriptions and the manifest. */
   description:
     'A private toolbox for PDFs, images, audio, video, code, data and text. Every tool runs in your browser, so your files never leave your device.',
@@ -64,7 +67,7 @@ export const siteConfig = {
    */
   analytics: process.env.NEXT_PUBLIC_ANALYTICS === 'true',
   /** BCP 47 language tag for <html lang> and Open Graph locale. */
-  locale: 'en',
+  locale: 'ar',
   /**
    * Prefix for localStorage keys. Deliberately independent of the product name
    * so a rename does not orphan people's favorites and settings.

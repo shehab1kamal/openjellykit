@@ -50,10 +50,17 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     // The boot script sets data-theme before hydration, hence the suppression.
     <html
       lang={siteConfig.locale}
+      dir="rtl"
       className={`${GeistSans.variable} ${GeistMono.variable}`}
       suppressHydrationWarning
     >
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Lemonada:wght@400;600;700&display=swap"
+        />
         <BootScript />
       </head>
       <body>

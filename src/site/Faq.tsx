@@ -17,9 +17,23 @@ type FaqEntry = {
  * keeps its ink and takes the accent on its chevron, so in a long list the
  * answers being read are easy to find again.
  */
-export function Faq({ items }: { items: readonly FaqEntry[] }) {
+export function Faq({
+  items,
+  dir,
+}: {
+  items: readonly FaqEntry[];
+  /**
+   * `ltr` for lists whose words are English inside an Arabic page: the Latin
+   * sentences keep their own direction, so a full stop stays at the end of the
+   * sentence instead of jumping to the other side.
+   */
+  dir?: 'ltr';
+}) {
   return (
-    <div className="max-w-[68ch] divide-y divide-line overflow-hidden rounded-lg border border-line bg-surface shadow-lift">
+    <div
+      dir={dir}
+      className={`max-w-[68ch] divide-y divide-line overflow-hidden rounded-lg border border-line bg-surface shadow-lift${dir === 'ltr' ? ' text-right' : ''}`}
+    >
       {items.map((item) => (
         <details key={item.q} className="group open:bg-sunken/40">
           <summary className="flex min-h-12 items-center justify-between gap-4 px-4 py-3 text-[15px] leading-snug font-medium text-ink shade hover:bg-sunken/60 focus-visible:-outline-offset-2">

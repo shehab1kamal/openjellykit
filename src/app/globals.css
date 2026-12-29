@@ -1104,3 +1104,25 @@ html[data-pins='2'] [data-pins-slot]:not([data-ready]) {
     display: table-header-group;
   }
 }
+
+
+/* ---- mazag skin: palette and fonts -------------------------------------- */
+:root {
+  --canvas: #f3e7d3;
+  --surface: #fbf3e4;
+  --sunken: #eaddc7;
+  --line: #e8d5b4;
+  --line-strong: #dcc6a1;
+  --ink: #2a2018;
+  --ink-soft: #6b5942;
+  --ink-faint: #8a7659;
+  --accent: #8e3f22;
+  --accent-strong: #77351b;
+  --accent-soft: #f6e3d6;
+  --accent-line: #e3bfa8;
+  --accent-text: #8e3f22;
+  --on-accent: #ffffff;
+}
+
+html { font-family: 'Tajawal', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+h1, h2, h3, .font-display { font-family: 'Lemonada', 'Tajawal', system-ui, sans-serif; letter-spacing: 0; }

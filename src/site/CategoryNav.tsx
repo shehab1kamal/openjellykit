@@ -34,8 +34,16 @@ export function CategoryNav({
     const list = strip.current;
     if (!list) return;
     const measure = () => {
-      const start = list.scrollLeft > 1;
-      const end = list.scrollLeft + list.clientWidth < list.scrollWidth - 1;
+      // In a right-to-left strip the browser reports scrollLeft from 0 at the
+      // reading start down to a negative value, so the two edges are read from
+      // the sign rather than assumed to run the same way as in a left-to-right
+      // page. Without this the "there is more this way" fade sits on the wrong
+      // side of an Arabic page and never appears on the side that has content.
+      const rtl = getComputedStyle(list).direction === 'rtl';
+      const max = Math.max(0, list.scrollWidth - list.clientWidth);
+      const travelled = rtl ? -list.scrollLeft : list.scrollLeft;
+      const start = travelled > 1;
+      const end = travelled < max - 1;
       setMore((was) => (was.start === start && was.end === end ? was : { start, end }));
     };
     let timer: ReturnType<typeof setTimeout> | undefined;

@@ -1,25 +1,25 @@
 import { defineStrings } from '@/lib/strings';
 
 export const s = defineStrings('site/tool-page', {
-  requiresAModernWeb: 'Requires a modern web browser with JavaScript enabled.',
-  breadcrumb: 'Breadcrumb',
-  home: 'Home',
-  runsOnYourDevice: 'Runs on your device',
-  sendsYourRequests: 'Sends the requests you make',
-  runsCodeIsolated: 'Runs your code in an isolated frame',
-  keepsYourWork: 'Keeps your work in this browser',
-  worksInTheBackground: 'Works in the background',
-  loadsAnEngineOnFirst: 'Loads an engine on first use',
-  aboutTool: (title: string) => `About ${title}`,
-  howItWorks: 'How it works',
-  questions: 'Questions',
+  requiresAModernWeb: 'يحتاج متصفحاً حديثاً مع تفعيل JavaScript.',
+  breadcrumb: 'مسار التنقل',
+  home: 'الرئيسية',
+  runsOnYourDevice: 'يعمل على جهازك',
+  sendsYourRequests: 'يرسل الطلبات التي تجريها',
+  runsCodeIsolated: 'يشغّل شفرتك في إطار معزول',
+  keepsYourWork: 'يحفظ عملك في هذا المتصفح',
+  worksInTheBackground: 'يعمل في الخلفية',
+  loadsAnEngineOnFirst: 'يحمّل المحرك عند أول استخدام',
+  aboutTool: (title: string) => `عن ${title}`,
+  howItWorks: 'كيف يعمل',
+  questions: 'أسئلة',
   everythingYouEnterHere:
-    'Everything you enter here is processed in this browser tab. Nothing is uploaded, logged or shared.',
+    'كل ما تدخله هنا يُعالج داخل هذه النافذة. لا يُرفع شيء ولا يُسجَّل ولا يُشارك.',
   privacyNetwork:
-    'This tool sends the requests you make to the address you enter, straight from this browser. Nothing else you enter here is uploaded, logged or shared.',
+    'ترسل هذه الأداة الطلبات التي تجريها إلى العنوان الذي تكتبه، مباشرة من هذا المتصفح. وما عدا ذلك لا يُرفع ولا يُسجَّل ولا يُشارك.',
   privacyPersists:
-    'What you make here is kept in this browser until you remove it; Settings can erase it.',
-  howPrivacyWorksHere: 'How privacy works here',
-  relatedTools: 'Related tools',
-  allInCategory: (category: string) => `All ${category.toLowerCase()} tools`,
+    'ما تصنعه هنا يبقى في هذا المتصفح حتى تحذفه؛ ويمكن للإعدادات محوه.',
+  howPrivacyWorksHere: 'كيف تعمل الخصوصية هنا',
+  relatedTools: 'أدوات ذات صلة',
+  allInCategory: (category: string) => `كل أدوات ${category}`,
 });

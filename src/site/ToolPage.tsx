@@ -175,10 +175,10 @@ export async function ToolPage({
                 share={{ [TITLE_MOVE]: TITLE_MOVE, default: 'none' }}
                 default="none"
               >
-                <span className="inline-block">{tool.title}</span>
+                <span className="inline-block" dir="ltr">{tool.title}</span>
               </ViewTransition>
             </h1>
-            <p className="mt-1 max-w-2xl text-[15px] text-ink-soft sm:leading-relaxed">
+            <p className="mt-1 max-w-2xl text-right text-[15px] text-ink-soft sm:leading-relaxed" dir="ltr">
               {tool.description}
             </p>
             <ul className="mt-2.5 flex flex-wrap gap-1.5 sm:mt-3">
@@ -229,7 +229,7 @@ export async function ToolPage({
           <h2 className="text-xl font-semibold tracking-tight text-ink">
             {s.aboutTool(tool.title)}
           </h2>
-          <div className="prose-site mt-3">
+          <div className="prose-site mt-3 text-right" dir="ltr">
             {tool.intro.split(/\n{2,}/).map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
@@ -245,14 +245,14 @@ export async function ToolPage({
                 >
                   {index + 1}
                 </span>
-                <span className="text-[15px] leading-relaxed text-ink-soft">{step}</span>
+                <span className="text-right text-[15px] leading-relaxed text-ink-soft" dir="ltr">{step}</span>
               </li>
             ))}
           </ol>
 
           <h2 className="mt-12 text-xl font-semibold tracking-tight text-ink">{s.questions}</h2>
           <div className="mt-4">
-            <Faq items={tool.faq} />
+            <Faq items={tool.faq} dir="ltr" />
           </div>
 
           <p className="mt-8 flex max-w-[68ch] items-start gap-2.5 rounded-lg border border-line bg-sunken/60 px-4 py-3 text-[13px] leading-relaxed text-ink-soft">

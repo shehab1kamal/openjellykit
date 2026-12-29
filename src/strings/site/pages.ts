@@ -2,8 +2,8 @@ import { pluralize } from '@/lib/format';
 import { defineStrings } from '@/lib/strings';
 
 export const s = defineStrings('site/pages', {
-  skipToContent: 'Skip to content',
-  home: 'Home',
+  skipToContent: 'انتقل إلى المحتوى',
+  home: 'الرئيسية',
   breadcrumb: 'Breadcrumb',
   toolCount: (count: number) => pluralize(count, 'tool'),
   // The home page's title, description and heading are the ones it was first found by; they
@@ -11,12 +11,12 @@ export const s = defineStrings('site/pages', {
   homeTitle: (name: string, tagline: string) => `${name}: ${tagline}`,
   homeHeading: (tagline: string) => `${tagline}.`,
   homeStats: (tools: number, categories: number) =>
-    `${pluralize(tools, 'free tool')} · ${categories} categories · 0 uploads · 0 ads`,
+    `${tools} أداة مجانية · ${categories} قسماً · بلا رفع ملفات · بلا إعلانات`,
   homeLead: (name: string, tools: number) =>
-    `${tools} private browser tools for PDFs, images, audio, video, code, data, design and text. Every ${name} tool runs locally on your device — works offline, with zero uploads, no accounts, no ads and no cookies.`,
-  browseByCategory: 'Browse by category',
-  browseAllTools: (tools: number) => `Browse all ${tools} tools`,
-  popularTools: 'Popular tools',
+    `${tools} أداة تعمل كلها داخل المتصفح: PDF، صور، صوت، فيديو، برمجة، بيانات، نص. كل أداة في ${name} تعمل على جهازك — تعمل بلا إنترنت، بلا رفع ملفات، بلا حساب، بلا إعلانات.`,
+  browseByCategory: 'تصفّح حسب القسم',
+  browseAllTools: (tools: number) => `تصفّح كل الأدوات (${tools})`,
+  popularTools: 'الأكثر استخداماً',
   // Written around the key itself: Press / anywhere to search
   pressKeyBefore: 'Press',
   pressKeyAfter: 'anywhere to search',
